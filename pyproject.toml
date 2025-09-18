@@ -1,0 +1,5 @@
+[project]
+name = "beets-stupidifyquotes"
+version = "0.0.1"
+description = "beets plugin to make quotes not “smart”"
+license = "WTFPL"
