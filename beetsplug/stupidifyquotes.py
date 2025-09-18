@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 
+# https://beets.readthedocs.io/en/stable/dev/plugins.html
+
 import re
 import collections.abc
 
